@@ -2,7 +2,7 @@
 
 在线访问：https://icey18899877399.github.io/romance-of-three-kingdoms-viz/
 
-中国传媒大学 2026 数据可视化课程大作业。技术栈：Python Flask + D3.js v7。
+技术栈：Python Flask + D3.js v7。
 
 ## 内容
 
