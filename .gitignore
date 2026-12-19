@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+_site/
+
+# 体积大的原始地理数据（共约 250 MB），重新获取方法见 scripts/build_territory.py
+data/chgis/
+data/jiangshan/
+
+# 页面已不再使用的封面图片（剧照版权不属于本项目）
+static/img/

@@ -1,0 +1,1881 @@
+{
+ "note": "旭日图扩展人物表（AIGC 辅助整理，人工校对）。在 faction_lexicon.json 的 65 位主要人物之外，补充书中有姓名、有事迹的人物。写法：阵营|身份 → 空格分隔的人名；“本名=别名1/别名2”表示带别名。阵营按最终归属；身份中“其他”指后妃、宦官、隐士、方士等不领兵也不任官的人物。新增人物只按本名匹配，数值是提及次数的下限；脚本会剔除正文中查不到的名字。",
+ "factions": {
+  "魏": "#3d5a80",
+  "蜀": "#4a7c59",
+  "吴": "#b5432f",
+  "群": "#7a6a53",
+  "晋": "#6b4c7a"
+ },
+ "people": 435,
+ "tree": {
+  "name": "三国",
+  "children": [
+   {
+    "name": "曹魏",
+    "key": "魏",
+    "children": [
+     {
+      "name": "君主",
+      "children": [
+       {
+        "name": "曹操",
+        "value": 958
+       },
+       {
+        "name": "曹丕",
+        "value": 87
+       },
+       {
+        "name": "曹叡",
+        "value": 46
+       },
+       {
+        "name": "曹芳",
+        "value": 17
+       },
+       {
+        "name": "曹髦",
+        "value": 10
+       },
+       {
+        "name": "曹奂",
+        "value": 7
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "children": [
+       {
+        "name": "司马懿",
+        "value": 322
+       },
+       {
+        "name": "司马昭",
+        "value": 95
+       },
+       {
+        "name": "徐庶",
+        "value": 71
+       },
+       {
+        "name": "钟会",
+        "value": 61
+       },
+       {
+        "name": "司马师",
+        "value": 58
+       },
+       {
+        "name": "贾诩",
+        "value": 57
+       },
+       {
+        "name": "荀彧",
+        "value": 55
+       },
+       {
+        "name": "郭嘉",
+        "value": 47
+       },
+       {
+        "name": "程昱",
+        "value": 42
+       },
+       {
+        "name": "华歆",
+        "value": 33
+       },
+       {
+        "name": "王朗",
+        "value": 33
+       },
+       {
+        "name": "满宠",
+        "value": 31
+       },
+       {
+        "name": "许攸",
+        "value": 31
+       },
+       {
+        "name": "荀攸",
+        "value": 29
+       },
+       {
+        "name": "辛毗",
+        "value": 26
+       },
+       {
+        "name": "刘晔",
+        "value": 25
+       },
+       {
+        "name": "王经",
+        "value": 20
+       },
+       {
+        "name": "杨阜",
+        "value": 20
+       },
+       {
+        "name": "钟繇",
+        "value": 17
+       },
+       {
+        "name": "杨修",
+        "value": 14
+       },
+       {
+        "name": "贾逵",
+        "value": 13
+       },
+       {
+        "name": "卫瓘",
+        "value": 13
+       },
+       {
+        "name": "毛玠",
+        "value": 12
+       },
+       {
+        "name": "蒯越",
+        "value": 12
+       },
+       {
+        "name": "何晏",
+        "value": 11
+       },
+       {
+        "name": "桓范",
+        "value": 11
+       },
+       {
+        "name": "陈群",
+        "value": 10
+       },
+       {
+        "name": "李胜",
+        "value": 10
+       },
+       {
+        "name": "蒋济",
+        "value": 9
+       },
+       {
+        "name": "邓飏",
+        "value": 8
+       },
+       {
+        "name": "司马孚",
+        "value": 6
+       },
+       {
+        "name": "王肃",
+        "value": 6
+       },
+       {
+        "name": "董昭",
+        "value": 6
+       },
+       {
+        "name": "崔琰",
+        "value": 5
+       },
+       {
+        "name": "孙资",
+        "value": 4
+       },
+       {
+        "name": "丁谧",
+        "value": 4
+       },
+       {
+        "name": "刘放",
+        "value": 3
+       },
+       {
+        "name": "王沈",
+        "value": 3
+       },
+       {
+        "name": "傅嘏",
+        "value": 2
+       },
+       {
+        "name": "陈矫",
+        "value": 2
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "children": [
+       {
+        "name": "邓艾",
+        "value": 163
+       },
+       {
+        "name": "张辽",
+        "value": 162
+       },
+       {
+        "name": "曹仁",
+        "value": 146
+       },
+       {
+        "name": "徐晃",
+        "value": 143
+       },
+       {
+        "name": "张郃",
+        "value": 131
+       },
+       {
+        "name": "庞德",
+        "value": 127
+       },
+       {
+        "name": "许褚",
+        "value": 121
+       },
+       {
+        "name": "夏侯惇",
+        "value": 114
+       },
+       {
+        "name": "曹真",
+        "value": 100
+       },
+       {
+        "name": "曹洪",
+        "value": 95
+       },
+       {
+        "name": "于禁",
+        "value": 90
+       },
+       {
+        "name": "夏侯渊",
+        "value": 88
+       },
+       {
+        "name": "孟达",
+        "value": 88
+       },
+       {
+        "name": "郭淮",
+        "value": 79
+       },
+       {
+        "name": "李典",
+        "value": 78
+       },
+       {
+        "name": "蔡瑁",
+        "value": 64
+       },
+       {
+        "name": "乐进",
+        "value": 52
+       },
+       {
+        "name": "曹休",
+        "value": 47
+       },
+       {
+        "name": "典韦",
+        "value": 45
+       },
+       {
+        "name": "夏侯楙",
+        "value": 43
+       },
+       {
+        "name": "曹爽",
+        "value": 40
+       },
+       {
+        "name": "陈泰",
+        "value": 35
+       },
+       {
+        "name": "孙礼",
+        "value": 32
+       },
+       {
+        "name": "刘岱",
+        "value": 28
+       },
+       {
+        "name": "王忠",
+        "value": 27
+       },
+       {
+        "name": "夏侯尚",
+        "value": 25
+       },
+       {
+        "name": "文聘",
+        "value": 25
+       },
+       {
+        "name": "郝昭",
+        "value": 25
+       },
+       {
+        "name": "王双",
+        "value": 24
+       },
+       {
+        "name": "诸葛诞",
+        "value": 22
+       },
+       {
+        "name": "高览",
+        "value": 22
+       },
+       {
+        "name": "邓忠",
+        "value": 21
+       },
+       {
+        "name": "毌丘俭",
+        "value": 19
+       },
+       {
+        "name": "张虎",
+        "value": 18
+       },
+       {
+        "name": "秦朗",
+        "value": 17
+       },
+       {
+        "name": "张允",
+        "value": 17
+       },
+       {
+        "name": "牛金",
+        "value": 16
+       },
+       {
+        "name": "胡遵",
+        "value": 16
+       },
+       {
+        "name": "吕虔",
+        "value": 16
+       },
+       {
+        "name": "车胄",
+        "value": 16
+       },
+       {
+        "name": "王基",
+        "value": 15
+       },
+       {
+        "name": "司马望",
+        "value": 15
+       },
+       {
+        "name": "臧霸",
+        "value": 14
+       },
+       {
+        "name": "申耽",
+        "value": 14
+       },
+       {
+        "name": "文鸯",
+        "value": 13
+       },
+       {
+        "name": "师纂",
+        "value": 13
+       },
+       {
+        "name": "韩福",
+        "value": 13
+       },
+       {
+        "name": "姜叙",
+        "value": 13
+       },
+       {
+        "name": "曹彰",
+        "value": 12
+       },
+       {
+        "name": "戴陵",
+        "value": 12
+       },
+       {
+        "name": "申仪",
+        "value": 12
+       },
+       {
+        "name": "朱灵",
+        "value": 11
+       },
+       {
+        "name": "卞喜",
+        "value": 10
+       },
+       {
+        "name": "史涣",
+        "value": 9
+       },
+       {
+        "name": "孔秀",
+        "value": 9
+       },
+       {
+        "name": "王植",
+        "value": 9
+       },
+       {
+        "name": "韩德",
+        "value": 9
+       },
+       {
+        "name": "蔡阳",
+        "value": 8
+       },
+       {
+        "name": "秦琪",
+        "value": 7
+       },
+       {
+        "name": "胡烈",
+        "value": 6
+       },
+       {
+        "name": "韩浩",
+        "value": 6
+       },
+       {
+        "name": "费耀",
+        "value": 5
+       },
+       {
+        "name": "田续",
+        "value": 5
+       },
+       {
+        "name": "孟坦",
+        "value": 5
+       },
+       {
+        "name": "王昶",
+        "value": 4
+       },
+       {
+        "name": "夏侯恩",
+        "value": 3
+       },
+       {
+        "name": "州泰",
+        "value": 3
+       },
+       {
+        "name": "李通",
+        "value": 3
+       },
+       {
+        "name": "庞会",
+        "value": 2
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "children": [
+       {
+        "name": "曹植",
+        "value": 15
+       },
+       {
+        "name": "甄氏",
+        "value": 7
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "蜀汉",
+    "key": "蜀",
+    "children": [
+     {
+      "name": "君主",
+      "children": [
+       {
+        "name": "刘备",
+        "value": 2300
+       },
+       {
+        "name": "刘禅",
+        "value": 247
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "children": [
+       {
+        "name": "诸葛亮",
+        "value": 1900
+       },
+       {
+        "name": "庞统",
+        "value": 115
+       },
+       {
+        "name": "孙乾",
+        "value": 99
+       },
+       {
+        "name": "法正",
+        "value": 59
+       },
+       {
+        "name": "杨仪",
+        "value": 56
+       },
+       {
+        "name": "糜竺",
+        "value": 55
+       },
+       {
+        "name": "马谡",
+        "value": 51
+       },
+       {
+        "name": "邓芝",
+        "value": 45
+       },
+       {
+        "name": "简雍",
+        "value": 34
+       },
+       {
+        "name": "费祎",
+        "value": 32
+       },
+       {
+        "name": "李严",
+        "value": 31
+       },
+       {
+        "name": "马良",
+        "value": 28
+       },
+       {
+        "name": "黄权",
+        "value": 28
+       },
+       {
+        "name": "蒋琬",
+        "value": 24
+       },
+       {
+        "name": "谯周",
+        "value": 24
+       },
+       {
+        "name": "伊籍",
+        "value": 22
+       },
+       {
+        "name": "陈震",
+        "value": 14
+       },
+       {
+        "name": "吕凯",
+        "value": 13
+       },
+       {
+        "name": "许靖",
+        "value": 12
+       },
+       {
+        "name": "郤正",
+        "value": 12
+       },
+       {
+        "name": "董允",
+        "value": 9
+       },
+       {
+        "name": "费诗",
+        "value": 8
+       },
+       {
+        "name": "秦宓",
+        "value": 7
+       },
+       {
+        "name": "刘巴",
+        "value": 5
+       },
+       {
+        "name": "宗预",
+        "value": 5
+       },
+       {
+        "name": "向朗",
+        "value": 1
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "children": [
+       {
+        "name": "关羽",
+        "value": 918
+       },
+       {
+        "name": "赵云",
+        "value": 404
+       },
+       {
+        "name": "张飞",
+        "value": 385
+       },
+       {
+        "name": "魏延",
+        "value": 326
+       },
+       {
+        "name": "姜维",
+        "value": 294
+       },
+       {
+        "name": "马超",
+        "value": 225
+       },
+       {
+        "name": "黄忠",
+        "value": 159
+       },
+       {
+        "name": "马岱",
+        "value": 129
+       },
+       {
+        "name": "关兴",
+        "value": 106
+       },
+       {
+        "name": "王平",
+        "value": 101
+       },
+       {
+        "name": "张苞",
+        "value": 85
+       },
+       {
+        "name": "张翼",
+        "value": 82
+       },
+       {
+        "name": "廖化",
+        "value": 79
+       },
+       {
+        "name": "关平",
+        "value": 71
+       },
+       {
+        "name": "刘封",
+        "value": 54
+       },
+       {
+        "name": "张嶷",
+        "value": 53
+       },
+       {
+        "name": "夏侯霸",
+        "value": 53
+       },
+       {
+        "name": "严颜",
+        "value": 46
+       },
+       {
+        "name": "吴懿",
+        "value": 37
+       },
+       {
+        "name": "吴班",
+        "value": 36
+       },
+       {
+        "name": "周仓",
+        "value": 23
+       },
+       {
+        "name": "高翔",
+        "value": 22
+       },
+       {
+        "name": "冯习",
+        "value": 20
+       },
+       {
+        "name": "吴兰",
+        "value": 19
+       },
+       {
+        "name": "傅佥",
+        "value": 16
+       },
+       {
+        "name": "傅彤",
+        "value": 13
+       },
+       {
+        "name": "张著",
+        "value": 11
+       },
+       {
+        "name": "蒋舒",
+        "value": 11
+       },
+       {
+        "name": "关索",
+        "value": 10
+       },
+       {
+        "name": "诸葛瞻",
+        "value": 9
+       },
+       {
+        "name": "李恢",
+        "value": 9
+       },
+       {
+        "name": "霍峻",
+        "value": 9
+       },
+       {
+        "name": "雷铜",
+        "value": 6
+       },
+       {
+        "name": "沙摩柯",
+        "value": 6
+       },
+       {
+        "name": "刘琰",
+        "value": 5
+       },
+       {
+        "name": "诸葛尚",
+        "value": 4
+       },
+       {
+        "name": "张遵",
+        "value": 3
+       },
+       {
+        "name": "阎宇",
+        "value": 3
+       },
+       {
+        "name": "赵广",
+        "value": 2
+       },
+       {
+        "name": "赵统",
+        "value": 2
+       },
+       {
+        "name": "黄崇",
+        "value": 1
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "children": [
+       {
+        "name": "黄皓",
+        "value": 29
+       },
+       {
+        "name": "甘夫人",
+        "value": 19
+       },
+       {
+        "name": "糜夫人",
+        "value": 14
+       },
+       {
+        "name": "诸葛均",
+        "value": 8
+       },
+       {
+        "name": "黄承彦",
+        "value": 4
+       },
+       {
+        "name": "刘谌",
+        "value": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "东吴",
+    "key": "吴",
+    "children": [
+     {
+      "name": "君主",
+      "children": [
+       {
+        "name": "孙权",
+        "value": 313
+       },
+       {
+        "name": "孙策",
+        "value": 129
+       },
+       {
+        "name": "孙坚",
+        "value": 56
+       },
+       {
+        "name": "孙皓",
+        "value": 14
+       },
+       {
+        "name": "孙亮",
+        "value": 13
+       },
+       {
+        "name": "孙休",
+        "value": 12
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "children": [
+       {
+        "name": "鲁肃",
+        "value": 188
+       },
+       {
+        "name": "张昭",
+        "value": 67
+       },
+       {
+        "name": "诸葛瑾",
+        "value": 34
+       },
+       {
+        "name": "孙綝",
+        "value": 29
+       },
+       {
+        "name": "吕范",
+        "value": 23
+       },
+       {
+        "name": "阚泽",
+        "value": 22
+       },
+       {
+        "name": "诸葛恪",
+        "value": 21
+       },
+       {
+        "name": "张温",
+        "value": 19
+       },
+       {
+        "name": "顾雍",
+        "value": 18
+       },
+       {
+        "name": "周鲂",
+        "value": 15
+       },
+       {
+        "name": "张纮",
+        "value": 14
+       },
+       {
+        "name": "孙峻",
+        "value": 14
+       },
+       {
+        "name": "虞翻",
+        "value": 12
+       },
+       {
+        "name": "步骘",
+        "value": 8
+       },
+       {
+        "name": "张布",
+        "value": 7
+       },
+       {
+        "name": "赵咨",
+        "value": 5
+       },
+       {
+        "name": "程秉",
+        "value": 4
+       },
+       {
+        "name": "潘濬",
+        "value": 4
+       },
+       {
+        "name": "薛综",
+        "value": 3
+       },
+       {
+        "name": "陆绩",
+        "value": 3
+       },
+       {
+        "name": "严畯",
+        "value": 3
+       },
+       {
+        "name": "濮阳兴",
+        "value": 3
+       },
+       {
+        "name": "万彧",
+        "value": 3
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "children": [
+       {
+        "name": "周瑜",
+        "value": 335
+       },
+       {
+        "name": "陆逊",
+        "value": 105
+       },
+       {
+        "name": "吕蒙",
+        "value": 100
+       },
+       {
+        "name": "甘宁",
+        "value": 82
+       },
+       {
+        "name": "黄盖",
+        "value": 79
+       },
+       {
+        "name": "程普",
+        "value": 71
+       },
+       {
+        "name": "徐盛",
+        "value": 64
+       },
+       {
+        "name": "周泰",
+        "value": 63
+       },
+       {
+        "name": "韩当",
+        "value": 61
+       },
+       {
+        "name": "太史慈",
+        "value": 60
+       },
+       {
+        "name": "丁奉",
+        "value": 55
+       },
+       {
+        "name": "糜芳",
+        "value": 40
+       },
+       {
+        "name": "凌统",
+        "value": 38
+       },
+       {
+        "name": "潘璋",
+        "value": 35
+       },
+       {
+        "name": "傅士仁",
+        "value": 25
+       },
+       {
+        "name": "蒋钦",
+        "value": 24
+       },
+       {
+        "name": "孙桓",
+        "value": 24
+       },
+       {
+        "name": "朱然",
+        "value": 22
+       },
+       {
+        "name": "陈武",
+        "value": 21
+       },
+       {
+        "name": "董袭",
+        "value": 20
+       },
+       {
+        "name": "文钦",
+        "value": 17
+       },
+       {
+        "name": "朱桓",
+        "value": 15
+       },
+       {
+        "name": "朱异",
+        "value": 11
+       },
+       {
+        "name": "孙韶",
+        "value": 10
+       },
+       {
+        "name": "陆抗",
+        "value": 9
+       },
+       {
+        "name": "张悌",
+        "value": 9
+       },
+       {
+        "name": "宋谦",
+        "value": 8
+       },
+       {
+        "name": "全琮",
+        "value": 7
+       },
+       {
+        "name": "祖茂",
+        "value": 6
+       },
+       {
+        "name": "唐咨",
+        "value": 6
+       },
+       {
+        "name": "孙静",
+        "value": 6
+       },
+       {
+        "name": "全端",
+        "value": 5
+       },
+       {
+        "name": "沈莹",
+        "value": 4
+       },
+       {
+        "name": "谭雄",
+        "value": 3
+       },
+       {
+        "name": "丁封",
+        "value": 2
+       },
+       {
+        "name": "孙瑜",
+        "value": 2
+       },
+       {
+        "name": "吕岱",
+        "value": 1
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "children": [
+       {
+        "name": "孙夫人",
+        "value": 32
+       },
+       {
+        "name": "乔国老",
+        "value": 14
+       },
+       {
+        "name": "吴国太",
+        "value": 7
+       },
+       {
+        "name": "小乔",
+        "value": 3
+       },
+       {
+        "name": "大乔",
+        "value": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "群雄",
+    "key": "群",
+    "children": [
+     {
+      "name": "君主",
+      "children": [
+       {
+        "name": "袁绍",
+        "value": 275
+       },
+       {
+        "name": "孟获",
+        "value": 159
+       },
+       {
+        "name": "刘表",
+        "value": 156
+       },
+       {
+        "name": "董卓",
+        "value": 123
+       },
+       {
+        "name": "袁术",
+        "value": 105
+       },
+       {
+        "name": "刘璋",
+        "value": 105
+       },
+       {
+        "name": "张鲁",
+        "value": 74
+       },
+       {
+        "name": "韩遂",
+        "value": 70
+       },
+       {
+        "name": "马腾",
+        "value": 55
+       },
+       {
+        "name": "袁尚",
+        "value": 54
+       },
+       {
+        "name": "公孙瓒",
+        "value": 45
+       },
+       {
+        "name": "陶谦",
+        "value": 45
+       },
+       {
+        "name": "孔融",
+        "value": 43
+       },
+       {
+        "name": "杨奉",
+        "value": 43
+       },
+       {
+        "name": "刘琦",
+        "value": 42
+       },
+       {
+        "name": "张绣",
+        "value": 39
+       },
+       {
+        "name": "献帝",
+        "value": 38
+       },
+       {
+        "name": "袁谭",
+        "value": 33
+       },
+       {
+        "name": "高定",
+        "value": 31
+       },
+       {
+        "name": "雍闿",
+        "value": 30
+       },
+       {
+        "name": "刘繇",
+        "value": 28
+       },
+       {
+        "name": "刘琮",
+        "value": 27
+       },
+       {
+        "name": "张济",
+        "value": 26
+       },
+       {
+        "name": "袁熙",
+        "value": 25
+       },
+       {
+        "name": "孟优",
+        "value": 24
+       },
+       {
+        "name": "张宝",
+        "value": 23
+       },
+       {
+        "name": "樊稠",
+        "value": 23
+       },
+       {
+        "name": "兀突骨",
+        "value": 23
+       },
+       {
+        "name": "韩暹",
+        "value": 21
+       },
+       {
+        "name": "张角",
+        "value": 20
+       },
+       {
+        "name": "公孙渊",
+        "value": 19
+       },
+       {
+        "name": "朵思",
+        "value": 17
+       },
+       {
+        "name": "韩玄",
+        "value": 16
+       },
+       {
+        "name": "赵范",
+        "value": 15
+       },
+       {
+        "name": "丁原",
+        "value": 14
+       },
+       {
+        "name": "朱褒",
+        "value": 14
+       },
+       {
+        "name": "张梁",
+        "value": 11
+       },
+       {
+        "name": "公孙康",
+        "value": 11
+       },
+       {
+        "name": "灵帝",
+        "value": 10
+       },
+       {
+        "name": "张卫",
+        "value": 10
+       },
+       {
+        "name": "韩馥",
+        "value": 9
+       },
+       {
+        "name": "鲍信",
+        "value": 9
+       },
+       {
+        "name": "金旋",
+        "value": 9
+       },
+       {
+        "name": "少帝",
+        "value": 8
+       },
+       {
+        "name": "木鹿大王",
+        "value": 8
+       },
+       {
+        "name": "带来洞主",
+        "value": 8
+       },
+       {
+        "name": "王匡",
+        "value": 7
+       },
+       {
+        "name": "严白虎",
+        "value": 5
+       },
+       {
+        "name": "刘度",
+        "value": 5
+       },
+       {
+        "name": "乔瑁",
+        "value": 5
+       },
+       {
+        "name": "张杨",
+        "value": 4
+       },
+       {
+        "name": "轲比能",
+        "value": 4
+       },
+       {
+        "name": "彻里吉",
+        "value": 3
+       },
+       {
+        "name": "公孙度",
+        "value": 2
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "children": [
+       {
+        "name": "陈宫",
+        "value": 57
+       },
+       {
+        "name": "董承",
+        "value": 52
+       },
+       {
+        "name": "审配",
+        "value": 45
+       },
+       {
+        "name": "王允",
+        "value": 41
+       },
+       {
+        "name": "何进",
+        "value": 36
+       },
+       {
+        "name": "李儒",
+        "value": 35
+       },
+       {
+        "name": "陈登",
+        "value": 32
+       },
+       {
+        "name": "张松",
+        "value": 32
+       },
+       {
+        "name": "田丰",
+        "value": 28
+       },
+       {
+        "name": "郭图",
+        "value": 28
+       },
+       {
+        "name": "杨松",
+        "value": 21
+       },
+       {
+        "name": "沮授",
+        "value": 20
+       },
+       {
+        "name": "逢纪",
+        "value": 20
+       },
+       {
+        "name": "李肃",
+        "value": 18
+       },
+       {
+        "name": "陈珪",
+        "value": 16
+       },
+       {
+        "name": "卢植",
+        "value": 16
+       },
+       {
+        "name": "杨彪",
+        "value": 16
+       },
+       {
+        "name": "伏完",
+        "value": 13
+       },
+       {
+        "name": "王子服",
+        "value": 12
+       },
+       {
+        "name": "蔡邕",
+        "value": 11
+       },
+       {
+        "name": "蒯良",
+        "value": 11
+       },
+       {
+        "name": "辛评",
+        "value": 8
+       },
+       {
+        "name": "阎圃",
+        "value": 7
+       },
+       {
+        "name": "王累",
+        "value": 6
+       },
+       {
+        "name": "种辑",
+        "value": 5
+       },
+       {
+        "name": "吴硕",
+        "value": 5
+       },
+       {
+        "name": "黄琬",
+        "value": 4
+       },
+       {
+        "name": "郑泰",
+        "value": 3
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "children": [
+       {
+        "name": "吕布",
+        "value": 375
+       },
+       {
+        "name": "李傕",
+        "value": 87
+       },
+       {
+        "name": "郭汜",
+        "value": 65
+       },
+       {
+        "name": "张任",
+        "value": 63
+       },
+       {
+        "name": "文丑",
+        "value": 58
+       },
+       {
+        "name": "黄祖",
+        "value": 56
+       },
+       {
+        "name": "颜良",
+        "value": 47
+       },
+       {
+        "name": "高顺",
+        "value": 42
+       },
+       {
+        "name": "冷苞",
+        "value": 37
+       },
+       {
+        "name": "纪灵",
+        "value": 36
+       },
+       {
+        "name": "刘璝",
+        "value": 29
+       },
+       {
+        "name": "华雄",
+        "value": 27
+       },
+       {
+        "name": "邓贤",
+        "value": 23
+       },
+       {
+        "name": "侯成",
+        "value": 22
+       },
+       {
+        "name": "魏续",
+        "value": 19
+       },
+       {
+        "name": "宋宪",
+        "value": 18
+       },
+       {
+        "name": "朱儁",
+        "value": 17
+       },
+       {
+        "name": "吕旷",
+        "value": 17
+       },
+       {
+        "name": "杨任",
+        "value": 16
+       },
+       {
+        "name": "越吉",
+        "value": 16
+       },
+       {
+        "name": "吕翔",
+        "value": 15
+       },
+       {
+        "name": "杨怀",
+        "value": 14
+       },
+       {
+        "name": "杨昂",
+        "value": 14
+       },
+       {
+        "name": "曹豹",
+        "value": 14
+       },
+       {
+        "name": "皇甫嵩",
+        "value": 14
+       },
+       {
+        "name": "杨秋",
+        "value": 13
+       },
+       {
+        "name": "淳于琼",
+        "value": 12
+       },
+       {
+        "name": "管亥",
+        "value": 12
+       },
+       {
+        "name": "高沛",
+        "value": 12
+       },
+       {
+        "name": "雅丹",
+        "value": 12
+       },
+       {
+        "name": "杨柏",
+        "value": 10
+       },
+       {
+        "name": "牛辅",
+        "value": 10
+       },
+       {
+        "name": "徐荣",
+        "value": 8
+       },
+       {
+        "name": "张闿",
+        "value": 8
+       },
+       {
+        "name": "蒋奇",
+        "value": 8
+       },
+       {
+        "name": "陈兰",
+        "value": 7
+       },
+       {
+        "name": "张勋",
+        "value": 7
+       },
+       {
+        "name": "李堪",
+        "value": 7
+       },
+       {
+        "name": "雷薄",
+        "value": 6
+       },
+       {
+        "name": "程远志",
+        "value": 5
+       },
+       {
+        "name": "邢道荣",
+        "value": 4
+       },
+       {
+        "name": "马休",
+        "value": 4
+       },
+       {
+        "name": "成宜",
+        "value": 4
+       },
+       {
+        "name": "胡轸",
+        "value": 4
+       },
+       {
+        "name": "邓茂",
+        "value": 3
+       },
+       {
+        "name": "胡车儿",
+        "value": 3
+       },
+       {
+        "name": "潘凤",
+        "value": 3
+       },
+       {
+        "name": "俞涉",
+        "value": 3
+       },
+       {
+        "name": "马铁",
+        "value": 3
+       },
+       {
+        "name": "梁兴",
+        "value": 3
+       },
+       {
+        "name": "马玩",
+        "value": 3
+       },
+       {
+        "name": "庞羲",
+        "value": 3
+       },
+       {
+        "name": "武安国",
+        "value": 2
+       },
+       {
+        "name": "程银",
+        "value": 2
+       },
+       {
+        "name": "张横",
+        "value": 2
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "children": [
+       {
+        "name": "貂蝉",
+        "value": 61
+       },
+       {
+        "name": "于吉",
+        "value": 29
+       },
+       {
+        "name": "张让",
+        "value": 20
+       },
+       {
+        "name": "祢衡",
+        "value": 19
+       },
+       {
+        "name": "吉平",
+        "value": 19
+       },
+       {
+        "name": "管辂",
+        "value": 18
+       },
+       {
+        "name": "左慈",
+        "value": 17
+       },
+       {
+        "name": "华佗",
+        "value": 16
+       },
+       {
+        "name": "普净",
+        "value": 16
+       },
+       {
+        "name": "蔡夫人",
+        "value": 16
+       },
+       {
+        "name": "何太后",
+        "value": 10
+       },
+       {
+        "name": "董太后",
+        "value": 10
+       },
+       {
+        "name": "蹇硕",
+        "value": 9
+       },
+       {
+        "name": "伏皇后",
+        "value": 9
+       },
+       {
+        "name": "祝融夫人",
+        "value": 8
+       },
+       {
+        "name": "司马徽",
+        "value": 5
+       },
+       {
+        "name": "赵忠",
+        "value": 5
+       },
+       {
+        "name": "孟节",
+        "value": 5
+       },
+       {
+        "name": "崔州平",
+        "value": 4
+       },
+       {
+        "name": "庞德公",
+        "value": 3
+       },
+       {
+        "name": "段珪",
+        "value": 2
+       },
+       {
+        "name": "南华老仙",
+        "value": 1
+       },
+       {
+        "name": "许劭",
+        "value": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "西晋",
+    "key": "晋",
+    "children": [
+     {
+      "name": "君主",
+      "children": [
+       {
+        "name": "司马炎",
+        "value": 13
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "children": [
+       {
+        "name": "贾充",
+        "value": 32
+       },
+       {
+        "name": "羊祜",
+        "value": 13
+       },
+       {
+        "name": "裴秀",
+        "value": 6
+       },
+       {
+        "name": "张华",
+        "value": 3
+       },
+       {
+        "name": "王浑",
+        "value": 2
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "children": [
+       {
+        "name": "杜预",
+        "value": 17
+       },
+       {
+        "name": "王濬",
+        "value": 14
+       },
+       {
+        "name": "周旨",
+        "value": 5
+       },
+       {
+        "name": "胡奋",
+        "value": 2
+       },
+       {
+        "name": "王戎",
+        "value": 2
+       },
+       {
+        "name": "唐彬",
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

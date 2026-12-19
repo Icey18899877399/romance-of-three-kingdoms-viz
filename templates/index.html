@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数说三国：《三国演义》120 回数据可视化</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <h1>数说三国</h1>
+    <p class="hero-sub">用数据重读《三国演义》一百二十回</p>
+  </header>
+
+  <main>
+    <section class="panel" id="s1">
+      <div class="panel-head">
+        <span class="panel-no">壹</span>
+        <div>
+          <h2>群雄起落：主要人物出场次数变化</h2>
+        </div>
+      </div>
+      <div class="legend" id="line-legend"></div>
+      <div class="chart" id="line-chart"></div>
+      <details class="fold" id="line-others" open><summary></summary></details>
+      <div class="findings" id="line-findings"></div>
+    </section>
+
+    <section class="panel" id="s2">
+      <div class="panel-head">
+        <span class="panel-no">贰</span>
+        <div>
+          <h2>烽火九州：书中主要战役分布</h2>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <div class="chart" id="battle-map"></div>
+        <div class="battle-list" id="battle-list"></div>
+      </div>
+      <div class="findings" id="map-findings"></div>
+    </section>
+
+    <section class="panel" id="s3">
+      <div class="panel-head">
+        <span class="panel-no">叁</span>
+        <div>
+          <h2>此消彼长：州郡势力随章回变化</h2>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <div>
+          <div class="chart" id="territory-map"></div>
+          <div class="chart" id="territory-strip"></div>
+        </div>
+        <div class="territory-side" id="territory-side"></div>
+      </div>
+      <div class="findings" id="territory-findings"></div>
+    </section>
+
+    <section class="panel" id="s4">
+      <div class="panel-head">
+        <span class="panel-no">肆</span>
+        <div>
+          <h2>文武百官：各阵营人物构成</h2>
+        </div>
+      </div>
+      <div class="chart sunburst-chart" id="sunburst-chart"></div>
+      <details class="fold" open>
+        <summary>人物名录（点击折叠 / 展开）</summary>
+        <div class="sunburst-roster" id="sunburst-roster"></div>
+      </details>
+      <div class="findings" id="sunburst-findings"></div>
+    </section>
+
+    <section class="panel" id="s5">
+      <div class="panel-head">
+        <span class="panel-no">伍</span>
+        <div>
+          <h2>世代相承：魏蜀吴君臣谱系</h2>
+        </div>
+      </div>
+      <div class="tree-legend" id="lineage-legend"></div>
+      <div class="chart lineage-chart" id="lineage-chart"></div>
+      <div class="findings" id="lineage-findings"></div>
+    </section>
+
+    <section class="panel" id="s6">
+      <div class="panel-head">
+        <span class="panel-no">陆</span>
+        <div>
+          <h2>回目有言：120 回标题高频词</h2>
+        </div>
+      </div>
+      <div class="cloud-wrap">
+        <div class="chart wordcloud-chart" id="wordcloud-chart"></div>
+        <div class="cloud-titles" id="wordcloud-titles"></div>
+      </div>
+      <div class="findings" id="wordcloud-findings"></div>
+    </section>
+
+  </main>
+
+  <div class="tooltip" id="tooltip"></div>
+  <script src="{{ url_for('static', filename='vendor/d3.v7.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/line_chart.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/battle_map.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/territory_map.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/sunburst.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/lineage_tree.js') }}"></script>
+  <script src="{{ url_for('static', filename='vendor/d3.layout.cloud.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/wordcloud.js') }}"></script></body>
+</html>

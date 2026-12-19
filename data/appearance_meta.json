@@ -1,0 +1,250 @@
+{
+ "source": "维基文库《三国演义》简体显示版（zh.wikisource.org/zh-hans/三國演義）",
+ "chapters": 120,
+ "total_chars": 598321,
+ "method": "按别名表最长优先、不重叠精确匹配，别名合并到本名；以每 10 回为一组求和。",
+ "limitations": "不计“备”“操”等单字指代和“丞相”“主公”等共用称呼，因此数值是提及次数的下限。",
+ "characters": [
+  {
+   "name": "刘备",
+   "faction": "蜀",
+   "aliases": [
+    "刘备",
+    "刘玄德",
+    "玄德",
+    "刘皇叔",
+    "先主"
+   ],
+   "total": 2300,
+   "peak_group": "31-40",
+   "last_chapter": 120,
+   "alias_counts": {
+    "刘备": 287,
+    "刘玄德": 65,
+    "玄德": 1744,
+    "刘皇叔": 32,
+    "先主": 172
+   }
+  },
+  {
+   "name": "诸葛亮",
+   "faction": "蜀",
+   "aliases": [
+    "诸葛亮",
+    "诸葛孔明",
+    "孔明",
+    "卧龙",
+    "武侯"
+   ],
+   "total": 1900,
+   "peak_group": "91-100",
+   "last_chapter": 120,
+   "alias_counts": {
+    "诸葛亮": 139,
+    "诸葛孔明": 10,
+    "孔明": 1672,
+    "卧龙": 40,
+    "武侯": 39
+   }
+  },
+  {
+   "name": "关羽",
+   "faction": "蜀",
+   "aliases": [
+    "关羽",
+    "关云长",
+    "云长",
+    "关公"
+   ],
+   "total": 918,
+   "peak_group": "21-30",
+   "last_chapter": 110,
+   "alias_counts": {
+    "关羽": 9,
+    "关云长": 28,
+    "云长": 368,
+    "关公": 513
+   }
+  },
+  {
+   "name": "张飞",
+   "faction": "蜀",
+   "aliases": [
+    "张飞",
+    "张翼德",
+    "翼德"
+   ],
+   "total": 385,
+   "peak_group": "61-70",
+   "last_chapter": 99,
+   "alias_counts": {
+    "张飞": 330,
+    "张翼德": 16,
+    "翼德": 39
+   }
+  },
+  {
+   "name": "赵云",
+   "faction": "蜀",
+   "aliases": [
+    "赵云",
+    "赵子龙",
+    "子龙"
+   ],
+   "total": 404,
+   "peak_group": "91-100",
+   "last_chapter": 110,
+   "alias_counts": {
+    "赵云": 308,
+    "赵子龙": 30,
+    "子龙": 66
+   }
+  },
+  {
+   "name": "姜维",
+   "faction": "蜀",
+   "aliases": [
+    "姜维",
+    "姜伯约",
+    "伯约"
+   ],
+   "total": 294,
+   "peak_group": "111-120",
+   "last_chapter": 120,
+   "alias_counts": {
+    "姜维": 272,
+    "姜伯约": 7,
+    "伯约": 15
+   }
+  },
+  {
+   "name": "曹操",
+   "faction": "魏",
+   "aliases": [
+    "曹操",
+    "曹孟德",
+    "孟德",
+    "阿瞒"
+   ],
+   "total": 958,
+   "peak_group": "41-50",
+   "last_chapter": 120,
+   "alias_counts": {
+    "曹操": 931,
+    "曹孟德": 4,
+    "孟德": 20,
+    "阿瞒": 3
+   }
+  },
+  {
+   "name": "司马懿",
+   "faction": "魏",
+   "aliases": [
+    "司马懿",
+    "司马仲达",
+    "仲达"
+   ],
+   "total": 322,
+   "peak_group": "101-110",
+   "last_chapter": 119,
+   "alias_counts": {
+    "司马懿": 286,
+    "司马仲达": 3,
+    "仲达": 33
+   }
+  },
+  {
+   "name": "孙权",
+   "faction": "吴",
+   "aliases": [
+    "孙权",
+    "孙仲谋",
+    "仲谋"
+   ],
+   "total": 313,
+   "peak_group": "61-70",
+   "last_chapter": 120,
+   "alias_counts": {
+    "孙权": 303,
+    "孙仲谋": 5,
+    "仲谋": 5
+   }
+  },
+  {
+   "name": "周瑜",
+   "faction": "吴",
+   "aliases": [
+    "周瑜",
+    "周公瑾",
+    "公瑾",
+    "周郎"
+   ],
+   "total": 335,
+   "peak_group": "41-50",
+   "last_chapter": 83,
+   "alias_counts": {
+    "周瑜": 242,
+    "周公瑾": 8,
+    "公瑾": 50,
+    "周郎": 35
+   }
+  },
+  {
+   "name": "吕布",
+   "faction": "群",
+   "aliases": [
+    "吕布",
+    "吕奉先",
+    "奉先"
+   ],
+   "total": 375,
+   "peak_group": "11-20",
+   "last_chapter": 97,
+   "alias_counts": {
+    "吕布": 360,
+    "吕奉先": 0,
+    "奉先": 15
+   }
+  }
+ ],
+ "events": [
+  {
+   "chapter": 1,
+   "label": "桃园结义"
+  },
+  {
+   "chapter": 30,
+   "label": "官渡之战"
+  },
+  {
+   "chapter": 38,
+   "label": "三顾茅庐"
+  },
+  {
+   "chapter": 49,
+   "label": "赤壁之战"
+  },
+  {
+   "chapter": 77,
+   "label": "关羽败亡"
+  },
+  {
+   "chapter": 85,
+   "label": "白帝托孤"
+  },
+  {
+   "chapter": 104,
+   "label": "孔明病逝"
+  },
+  {
+   "chapter": 120,
+   "label": "三分归晋"
+  }
+ ],
+ "factions": {
+  "魏": "#3d5a80",
+  "蜀": "#4a7c59",
+  "吴": "#b5432f",
+  "群": "#7a6a53"
+ }
+}

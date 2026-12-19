@@ -1,0 +1,3333 @@
+{
+ "note": "魏蜀吴谱系（AIGC 辅助整理，人工按《三国演义》与《三国志》核对）。边的类型：血缘＝父子；收养＝养子；结义＝桃园结义；臣属＝辅佐或受其节制；传承＝继承遗志。重臣挂在主要效力或受托孤的君主之下。",
+ "relations": {
+  "血缘": {
+   "label": "父子",
+   "dash": null
+  },
+  "收养": {
+   "label": "养子",
+   "dash": "2 3"
+  },
+  "结义": {
+   "label": "结义",
+   "dash": "8 3"
+  },
+  "臣属": {
+   "label": "臣属",
+   "dash": "1 3"
+  },
+  "传承": {
+   "label": "传承",
+   "dash": "6 2 1 2"
+  }
+ },
+ "factions": {
+  "魏": "#3d5a80",
+  "蜀": "#4a7c59",
+  "吴": "#b5432f",
+  "群": "#7a6a53",
+  "晋": "#6b4c7a"
+ },
+ "tree": {
+  "name": "三国",
+  "children": [
+   {
+    "name": "曹魏",
+    "faction": "魏",
+    "children": [
+     {
+      "name": "曹操",
+      "role": "君主",
+      "title": "魏王，曹魏奠基者",
+      "children": [
+       {
+        "name": "曹丕",
+        "rel": "血缘",
+        "role": "君主",
+        "title": "魏文帝（第 1 位皇帝）",
+        "children": [
+         {
+          "name": "曹叡",
+          "rel": "血缘",
+          "role": "君主",
+          "title": "魏明帝（第 2 位）",
+          "children": [
+           {
+            "name": "曹芳",
+            "rel": "收养",
+            "role": "君主",
+            "title": "齐王（第 3 位），被司马师废黜",
+            "mentions": 17,
+            "faction": "魏"
+           },
+           {
+            "name": "曹爽",
+            "rel": "臣属",
+            "role": "臣子",
+            "title": "托孤大臣，高平陵之变被杀",
+            "mentions": 40,
+            "faction": "魏"
+           }
+          ],
+          "mentions": 46,
+          "faction": "魏"
+         },
+         {
+          "name": "曹霖",
+          "rel": "血缘",
+          "role": "宗室",
+          "title": "东海王",
+          "children": [
+           {
+            "name": "曹髦",
+            "rel": "血缘",
+            "role": "君主",
+            "title": "高贵乡公（第 4 位），死于南阙",
+            "mentions": 10,
+            "faction": "魏"
+           }
+          ],
+          "mentions": 1,
+          "faction": "魏"
+         },
+         {
+          "name": "司马懿",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "受曹丕、曹叡托孤",
+          "children": [
+           {
+            "name": "司马师",
+            "rel": "血缘",
+            "role": "宗室",
+            "title": "废曹芳，掌魏国大权",
+            "mentions": 58,
+            "faction": "魏"
+           },
+           {
+            "name": "司马昭",
+            "rel": "血缘",
+            "role": "宗室",
+            "title": "晋王，灭蜀",
+            "children": [
+             {
+              "name": "司马炎",
+              "rel": "血缘",
+              "role": "君主",
+              "title": "晋武帝，受魏禅，灭吴统一",
+              "mentions": 13,
+              "faction": "魏"
+             },
+             {
+              "name": "邓艾",
+              "rel": "臣属",
+              "role": "臣子",
+              "title": "偷渡阴平，灭蜀",
+              "mentions": 163,
+              "faction": "魏"
+             },
+             {
+              "name": "钟会",
+              "rel": "臣属",
+              "role": "臣子",
+              "title": "伐蜀主帅，后谋反被杀",
+              "mentions": 61,
+              "faction": "魏"
+             }
+            ],
+            "mentions": 95,
+            "faction": "魏"
+           }
+          ],
+          "mentions": 322,
+          "faction": "魏"
+         },
+         {
+          "name": "曹真",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "大司马，屡拒诸葛亮",
+          "mentions": 100,
+          "faction": "魏"
+         }
+        ],
+        "mentions": 87,
+        "faction": "魏"
+       },
+       {
+        "name": "曹植",
+        "rel": "血缘",
+        "role": "宗室",
+        "title": "陈思王，七步成诗",
+        "mentions": 15,
+        "faction": "魏"
+       },
+       {
+        "name": "曹彰",
+        "rel": "血缘",
+        "role": "宗室",
+        "title": "任城王，黄须儿",
+        "mentions": 12,
+        "faction": "魏"
+       },
+       {
+        "name": "曹宇",
+        "rel": "血缘",
+        "role": "宗室",
+        "title": "燕王",
+        "children": [
+         {
+          "name": "曹奂",
+          "rel": "血缘",
+          "role": "君主",
+          "title": "魏元帝（第 5 位），禅位于晋",
+          "mentions": 7,
+          "faction": "魏"
+         }
+        ],
+        "mentions": 2,
+        "faction": "魏"
+       },
+       {
+        "name": "荀彧",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "王佐之才",
+        "mentions": 55,
+        "faction": "魏"
+       },
+       {
+        "name": "郭嘉",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "遗计定辽东",
+        "mentions": 47,
+        "faction": "魏"
+       },
+       {
+        "name": "夏侯惇",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "拔矢啖睛",
+        "mentions": 114,
+        "faction": "魏"
+       },
+       {
+        "name": "张辽",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "威震逍遥津",
+        "mentions": 162,
+        "faction": "魏"
+       },
+       {
+        "name": "许褚",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "虎痴",
+        "mentions": 121,
+        "faction": "魏"
+       },
+       {
+        "name": "徐晃",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "大战沔水",
+        "mentions": 143,
+        "faction": "魏"
+       }
+      ],
+      "mentions": 958,
+      "faction": "魏"
+     },
+     {
+      "name": "文臣",
+      "group": true,
+      "faction": "魏",
+      "children": [
+       {
+        "name": "徐庶",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 71
+       },
+       {
+        "name": "贾诩",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 57
+       },
+       {
+        "name": "程昱",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 42
+       },
+       {
+        "name": "华歆",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 33
+       },
+       {
+        "name": "王朗",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 33
+       },
+       {
+        "name": "满宠",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 31
+       },
+       {
+        "name": "许攸",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 31
+       },
+       {
+        "name": "荀攸",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 29
+       },
+       {
+        "name": "辛毗",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 26
+       },
+       {
+        "name": "刘晔",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 25
+       },
+       {
+        "name": "王经",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 20
+       },
+       {
+        "name": "杨阜",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 20
+       },
+       {
+        "name": "钟繇",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 17
+       },
+       {
+        "name": "杨修",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 14
+       },
+       {
+        "name": "贾逵",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "卫瓘",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "毛玠",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 12
+       },
+       {
+        "name": "蒯越",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 12
+       },
+       {
+        "name": "何晏",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 11
+       },
+       {
+        "name": "桓范",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 11
+       },
+       {
+        "name": "陈群",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 10
+       },
+       {
+        "name": "李胜",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 10
+       },
+       {
+        "name": "蒋济",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 9
+       },
+       {
+        "name": "邓飏",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 8
+       },
+       {
+        "name": "司马孚",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 6
+       },
+       {
+        "name": "王肃",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 6
+       },
+       {
+        "name": "董昭",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 6
+       },
+       {
+        "name": "崔琰",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 5
+       },
+       {
+        "name": "孙资",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 4
+       },
+       {
+        "name": "丁谧",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 4
+       },
+       {
+        "name": "刘放",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 3
+       },
+       {
+        "name": "王沈",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 3
+       },
+       {
+        "name": "傅嘏",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 2
+       },
+       {
+        "name": "陈矫",
+        "role": "文臣",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 2
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "group": true,
+      "faction": "魏",
+      "children": [
+       {
+        "name": "曹仁",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 146
+       },
+       {
+        "name": "张郃",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 131
+       },
+       {
+        "name": "庞德",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 127
+       },
+       {
+        "name": "曹洪",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 95
+       },
+       {
+        "name": "于禁",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 90
+       },
+       {
+        "name": "夏侯渊",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 88
+       },
+       {
+        "name": "孟达",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 88
+       },
+       {
+        "name": "郭淮",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 79
+       },
+       {
+        "name": "李典",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 78
+       },
+       {
+        "name": "蔡瑁",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 64
+       },
+       {
+        "name": "乐进",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 52
+       },
+       {
+        "name": "曹休",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 47
+       },
+       {
+        "name": "典韦",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 45
+       },
+       {
+        "name": "夏侯楙",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 43
+       },
+       {
+        "name": "陈泰",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 35
+       },
+       {
+        "name": "孙礼",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 32
+       },
+       {
+        "name": "刘岱",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 28
+       },
+       {
+        "name": "王忠",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 27
+       },
+       {
+        "name": "夏侯尚",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 25
+       },
+       {
+        "name": "文聘",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 25
+       },
+       {
+        "name": "郝昭",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 25
+       },
+       {
+        "name": "王双",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 24
+       },
+       {
+        "name": "诸葛诞",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 22
+       },
+       {
+        "name": "高览",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 22
+       },
+       {
+        "name": "邓忠",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 21
+       },
+       {
+        "name": "毌丘俭",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 19
+       },
+       {
+        "name": "张虎",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 18
+       },
+       {
+        "name": "秦朗",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 17
+       },
+       {
+        "name": "张允",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 17
+       },
+       {
+        "name": "牛金",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 16
+       },
+       {
+        "name": "胡遵",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 16
+       },
+       {
+        "name": "吕虔",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 16
+       },
+       {
+        "name": "车胄",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 16
+       },
+       {
+        "name": "王基",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 15
+       },
+       {
+        "name": "司马望",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 15
+       },
+       {
+        "name": "臧霸",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 14
+       },
+       {
+        "name": "申耽",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 14
+       },
+       {
+        "name": "文鸯",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "师纂",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "韩福",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "姜叙",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 13
+       },
+       {
+        "name": "戴陵",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 12
+       },
+       {
+        "name": "申仪",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 12
+       },
+       {
+        "name": "朱灵",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 11
+       },
+       {
+        "name": "卞喜",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 10
+       },
+       {
+        "name": "史涣",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 9
+       },
+       {
+        "name": "孔秀",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 9
+       },
+       {
+        "name": "王植",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 9
+       },
+       {
+        "name": "韩德",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 9
+       },
+       {
+        "name": "蔡阳",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 8
+       },
+       {
+        "name": "秦琪",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 7
+       },
+       {
+        "name": "胡烈",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 6
+       },
+       {
+        "name": "韩浩",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 6
+       },
+       {
+        "name": "费耀",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 5
+       },
+       {
+        "name": "田续",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 5
+       },
+       {
+        "name": "孟坦",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 5
+       },
+       {
+        "name": "王昶",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 4
+       },
+       {
+        "name": "夏侯恩",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 3
+       },
+       {
+        "name": "州泰",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 3
+       },
+       {
+        "name": "李通",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 3
+       },
+       {
+        "name": "庞会",
+        "role": "武将",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 2
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "group": true,
+      "faction": "魏",
+      "children": [
+       {
+        "name": "甄氏",
+        "role": "其他",
+        "extra": true,
+        "faction": "魏",
+        "mentions": 7
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "蜀汉",
+    "faction": "蜀",
+    "children": [
+     {
+      "name": "刘备",
+      "role": "君主",
+      "title": "汉昭烈帝",
+      "children": [
+       {
+        "name": "刘禅",
+        "rel": "血缘",
+        "role": "君主",
+        "title": "后主，降魏",
+        "children": [
+         {
+          "name": "刘谌",
+          "rel": "血缘",
+          "role": "宗室",
+          "title": "北地王，哭祖庙殉国",
+          "mentions": 3,
+          "faction": "蜀"
+         }
+        ],
+        "mentions": 247,
+        "faction": "蜀"
+       },
+       {
+        "name": "刘封",
+        "rel": "收养",
+        "role": "宗室",
+        "title": "养子，因不救关羽被赐死",
+        "mentions": 54,
+        "faction": "蜀"
+       },
+       {
+        "name": "关羽",
+        "rel": "结义",
+        "role": "臣子",
+        "title": "桃园结义二弟",
+        "children": [
+         {
+          "name": "关平",
+          "rel": "收养",
+          "role": "臣子",
+          "title": "养子，随关羽死于麦城",
+          "mentions": 71,
+          "faction": "蜀"
+         },
+         {
+          "name": "关兴",
+          "rel": "血缘",
+          "role": "臣子",
+          "title": "随诸葛亮北伐",
+          "mentions": 106,
+          "faction": "蜀"
+         }
+        ],
+        "mentions": 918,
+        "faction": "蜀"
+       },
+       {
+        "name": "张飞",
+        "rel": "结义",
+        "role": "臣子",
+        "title": "桃园结义三弟",
+        "children": [
+         {
+          "name": "张苞",
+          "rel": "血缘",
+          "role": "臣子",
+          "title": "随诸葛亮北伐",
+          "mentions": 85,
+          "faction": "蜀"
+         }
+        ],
+        "mentions": 385,
+        "faction": "蜀"
+       },
+       {
+        "name": "诸葛亮",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "丞相，白帝城受托孤",
+        "children": [
+         {
+          "name": "诸葛瞻",
+          "rel": "血缘",
+          "role": "臣子",
+          "title": "战死绵竹",
+          "children": [
+           {
+            "name": "诸葛尚",
+            "rel": "血缘",
+            "role": "臣子",
+            "title": "随父战死",
+            "mentions": 4,
+            "faction": "蜀"
+           }
+          ],
+          "mentions": 9,
+          "faction": "蜀"
+         },
+         {
+          "name": "姜维",
+          "rel": "传承",
+          "role": "臣子",
+          "title": "继承北伐，九伐中原",
+          "mentions": 294,
+          "faction": "蜀"
+         },
+         {
+          "name": "蒋琬",
+          "rel": "传承",
+          "role": "臣子",
+          "title": "继任执政",
+          "mentions": 24,
+          "faction": "蜀"
+         },
+         {
+          "name": "费祎",
+          "rel": "传承",
+          "role": "臣子",
+          "title": "继蒋琬执政",
+          "mentions": 32,
+          "faction": "蜀"
+         }
+        ],
+        "mentions": 1900,
+        "faction": "蜀"
+       },
+       {
+        "name": "庞统",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "凤雏，殁于落凤坡",
+        "mentions": 115,
+        "faction": "蜀"
+       },
+       {
+        "name": "赵云",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "长坂坡单骑救主",
+        "mentions": 404,
+        "faction": "蜀"
+       },
+       {
+        "name": "马超",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "五虎上将",
+        "mentions": 225,
+        "faction": "蜀"
+       },
+       {
+        "name": "黄忠",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "定军山斩夏侯渊",
+        "mentions": 159,
+        "faction": "蜀"
+       },
+       {
+        "name": "魏延",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "镇守汉中",
+        "mentions": 326,
+        "faction": "蜀"
+       }
+      ],
+      "mentions": 2300,
+      "faction": "蜀"
+     },
+     {
+      "name": "文臣",
+      "group": true,
+      "faction": "蜀",
+      "children": [
+       {
+        "name": "孙乾",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 99
+       },
+       {
+        "name": "法正",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 59
+       },
+       {
+        "name": "杨仪",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 56
+       },
+       {
+        "name": "糜竺",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 55
+       },
+       {
+        "name": "马谡",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 51
+       },
+       {
+        "name": "邓芝",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 45
+       },
+       {
+        "name": "简雍",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 34
+       },
+       {
+        "name": "李严",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 31
+       },
+       {
+        "name": "马良",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 28
+       },
+       {
+        "name": "黄权",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 28
+       },
+       {
+        "name": "谯周",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 24
+       },
+       {
+        "name": "伊籍",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 22
+       },
+       {
+        "name": "陈震",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 14
+       },
+       {
+        "name": "吕凯",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 13
+       },
+       {
+        "name": "许靖",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 12
+       },
+       {
+        "name": "郤正",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 12
+       },
+       {
+        "name": "董允",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 9
+       },
+       {
+        "name": "费诗",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 8
+       },
+       {
+        "name": "秦宓",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 7
+       },
+       {
+        "name": "刘巴",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 5
+       },
+       {
+        "name": "宗预",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 5
+       },
+       {
+        "name": "向朗",
+        "role": "文臣",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 1
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "group": true,
+      "faction": "蜀",
+      "children": [
+       {
+        "name": "马岱",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 129
+       },
+       {
+        "name": "王平",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 101
+       },
+       {
+        "name": "张翼",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 82
+       },
+       {
+        "name": "廖化",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 79
+       },
+       {
+        "name": "张嶷",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 53
+       },
+       {
+        "name": "夏侯霸",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 53
+       },
+       {
+        "name": "严颜",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 46
+       },
+       {
+        "name": "吴懿",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 37
+       },
+       {
+        "name": "吴班",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 36
+       },
+       {
+        "name": "周仓",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 23
+       },
+       {
+        "name": "高翔",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 22
+       },
+       {
+        "name": "冯习",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 20
+       },
+       {
+        "name": "吴兰",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 19
+       },
+       {
+        "name": "傅佥",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 16
+       },
+       {
+        "name": "傅彤",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 13
+       },
+       {
+        "name": "张著",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 11
+       },
+       {
+        "name": "蒋舒",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 11
+       },
+       {
+        "name": "关索",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 10
+       },
+       {
+        "name": "李恢",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 9
+       },
+       {
+        "name": "霍峻",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 9
+       },
+       {
+        "name": "雷铜",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 6
+       },
+       {
+        "name": "沙摩柯",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 6
+       },
+       {
+        "name": "刘琰",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 5
+       },
+       {
+        "name": "张遵",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 3
+       },
+       {
+        "name": "阎宇",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 3
+       },
+       {
+        "name": "赵广",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 2
+       },
+       {
+        "name": "赵统",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 2
+       },
+       {
+        "name": "黄崇",
+        "role": "武将",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 1
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "group": true,
+      "faction": "蜀",
+      "children": [
+       {
+        "name": "黄皓",
+        "role": "其他",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 29
+       },
+       {
+        "name": "甘夫人",
+        "role": "其他",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 19
+       },
+       {
+        "name": "糜夫人",
+        "role": "其他",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 14
+       },
+       {
+        "name": "诸葛均",
+        "role": "其他",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 8
+       },
+       {
+        "name": "黄承彦",
+        "role": "其他",
+        "extra": true,
+        "faction": "蜀",
+        "mentions": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "东吴",
+    "faction": "吴",
+    "children": [
+     {
+      "name": "孙坚",
+      "role": "君主",
+      "title": "长沙太守，东吴奠基者",
+      "children": [
+       {
+        "name": "孙策",
+        "rel": "血缘",
+        "role": "君主",
+        "title": "小霸王，平定江东",
+        "children": [
+         {
+          "name": "周瑜",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "赤壁主帅",
+          "mentions": 335,
+          "faction": "吴"
+         },
+         {
+          "name": "太史慈",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "神亭酣斗后归降",
+          "mentions": 60,
+          "faction": "吴"
+         }
+        ],
+        "mentions": 129,
+        "faction": "吴"
+       },
+       {
+        "name": "孙权",
+        "rel": "血缘",
+        "role": "君主",
+        "title": "吴大帝",
+        "children": [
+         {
+          "name": "孙亮",
+          "rel": "血缘",
+          "role": "君主",
+          "title": "会稽王（第 2 位），被废",
+          "mentions": 13,
+          "faction": "吴"
+         },
+         {
+          "name": "孙休",
+          "rel": "血缘",
+          "role": "君主",
+          "title": "吴景帝（第 3 位）",
+          "mentions": 12,
+          "faction": "吴"
+         },
+         {
+          "name": "孙和",
+          "rel": "血缘",
+          "role": "宗室",
+          "title": "废太子",
+          "children": [
+           {
+            "name": "孙皓",
+            "rel": "血缘",
+            "role": "君主",
+            "title": "末帝，降晋",
+            "mentions": 14,
+            "faction": "吴"
+           }
+          ],
+          "mentions": 2,
+          "faction": "吴"
+         },
+         {
+          "name": "鲁肃",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "力主联刘抗曹",
+          "mentions": 188,
+          "faction": "吴"
+         },
+         {
+          "name": "吕蒙",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "白衣渡江",
+          "mentions": 100,
+          "faction": "吴"
+         },
+         {
+          "name": "陆逊",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "夷陵火烧连营",
+          "children": [
+           {
+            "name": "陆抗",
+            "rel": "血缘",
+            "role": "臣子",
+            "title": "晚吴名将",
+            "mentions": 9,
+            "faction": "吴"
+           }
+          ],
+          "mentions": 105,
+          "faction": "吴"
+         },
+         {
+          "name": "诸葛恪",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "受孙权托孤，被孙峻所杀",
+          "mentions": 21,
+          "faction": "吴"
+         },
+         {
+          "name": "甘宁",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "百骑劫魏营",
+          "mentions": 82,
+          "faction": "吴"
+         },
+         {
+          "name": "丁奉",
+          "rel": "臣属",
+          "role": "臣子",
+          "title": "雪中奋短兵",
+          "mentions": 55,
+          "faction": "吴"
+         }
+        ],
+        "mentions": 313,
+        "faction": "吴"
+       },
+       {
+        "name": "黄盖",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "苦肉计",
+        "mentions": 79,
+        "faction": "吴"
+       },
+       {
+        "name": "程普",
+        "rel": "臣属",
+        "role": "臣子",
+        "title": "三朝老将",
+        "mentions": 71,
+        "faction": "吴"
+       }
+      ],
+      "mentions": 56,
+      "faction": "吴"
+     },
+     {
+      "name": "文臣",
+      "group": true,
+      "faction": "吴",
+      "children": [
+       {
+        "name": "张昭",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 67
+       },
+       {
+        "name": "诸葛瑾",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 34
+       },
+       {
+        "name": "孙綝",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 29
+       },
+       {
+        "name": "吕范",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 23
+       },
+       {
+        "name": "阚泽",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 22
+       },
+       {
+        "name": "张温",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 19
+       },
+       {
+        "name": "顾雍",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 18
+       },
+       {
+        "name": "周鲂",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 15
+       },
+       {
+        "name": "张纮",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 14
+       },
+       {
+        "name": "孙峻",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 14
+       },
+       {
+        "name": "虞翻",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 12
+       },
+       {
+        "name": "步骘",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 8
+       },
+       {
+        "name": "张布",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 7
+       },
+       {
+        "name": "赵咨",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 5
+       },
+       {
+        "name": "程秉",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 4
+       },
+       {
+        "name": "潘濬",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 4
+       },
+       {
+        "name": "薛综",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "陆绩",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "严畯",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "濮阳兴",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "万彧",
+        "role": "文臣",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "group": true,
+      "faction": "吴",
+      "children": [
+       {
+        "name": "徐盛",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 64
+       },
+       {
+        "name": "周泰",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 63
+       },
+       {
+        "name": "韩当",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 61
+       },
+       {
+        "name": "糜芳",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 40
+       },
+       {
+        "name": "凌统",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 38
+       },
+       {
+        "name": "潘璋",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 35
+       },
+       {
+        "name": "傅士仁",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 25
+       },
+       {
+        "name": "蒋钦",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 24
+       },
+       {
+        "name": "孙桓",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 24
+       },
+       {
+        "name": "朱然",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 22
+       },
+       {
+        "name": "陈武",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 21
+       },
+       {
+        "name": "董袭",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 20
+       },
+       {
+        "name": "文钦",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 17
+       },
+       {
+        "name": "朱桓",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 15
+       },
+       {
+        "name": "朱异",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 11
+       },
+       {
+        "name": "孙韶",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 10
+       },
+       {
+        "name": "张悌",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 9
+       },
+       {
+        "name": "宋谦",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 8
+       },
+       {
+        "name": "全琮",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 7
+       },
+       {
+        "name": "祖茂",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 6
+       },
+       {
+        "name": "唐咨",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 6
+       },
+       {
+        "name": "孙静",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 6
+       },
+       {
+        "name": "全端",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 5
+       },
+       {
+        "name": "沈莹",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 4
+       },
+       {
+        "name": "谭雄",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "丁封",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 2
+       },
+       {
+        "name": "孙瑜",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 2
+       },
+       {
+        "name": "吕岱",
+        "role": "武将",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 1
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "group": true,
+      "faction": "吴",
+      "children": [
+       {
+        "name": "孙夫人",
+        "role": "其他",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 32
+       },
+       {
+        "name": "乔国老",
+        "role": "其他",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 14
+       },
+       {
+        "name": "吴国太",
+        "role": "其他",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 7
+       },
+       {
+        "name": "小乔",
+        "role": "其他",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 3
+       },
+       {
+        "name": "大乔",
+        "role": "其他",
+        "extra": true,
+        "faction": "吴",
+        "mentions": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "群雄",
+    "faction": "群",
+    "children": [
+     {
+      "name": "君主",
+      "group": true,
+      "faction": "群",
+      "children": [
+       {
+        "name": "袁绍",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 275
+       },
+       {
+        "name": "孟获",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 159
+       },
+       {
+        "name": "刘表",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 156
+       },
+       {
+        "name": "董卓",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 123
+       },
+       {
+        "name": "袁术",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 105
+       },
+       {
+        "name": "刘璋",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 105
+       },
+       {
+        "name": "张鲁",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 74
+       },
+       {
+        "name": "韩遂",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 70
+       },
+       {
+        "name": "马腾",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 55
+       },
+       {
+        "name": "袁尚",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 54
+       },
+       {
+        "name": "公孙瓒",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 45
+       },
+       {
+        "name": "陶谦",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 45
+       },
+       {
+        "name": "孔融",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 43
+       },
+       {
+        "name": "杨奉",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 43
+       },
+       {
+        "name": "刘琦",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 42
+       },
+       {
+        "name": "张绣",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 39
+       },
+       {
+        "name": "献帝",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 38
+       },
+       {
+        "name": "袁谭",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 33
+       },
+       {
+        "name": "高定",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 31
+       },
+       {
+        "name": "雍闿",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 30
+       },
+       {
+        "name": "刘繇",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 28
+       },
+       {
+        "name": "刘琮",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 27
+       },
+       {
+        "name": "张济",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 26
+       },
+       {
+        "name": "袁熙",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 25
+       },
+       {
+        "name": "孟优",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 24
+       },
+       {
+        "name": "张宝",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 23
+       },
+       {
+        "name": "樊稠",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 23
+       },
+       {
+        "name": "兀突骨",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 23
+       },
+       {
+        "name": "韩暹",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 21
+       },
+       {
+        "name": "张角",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 20
+       },
+       {
+        "name": "公孙渊",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 19
+       },
+       {
+        "name": "朵思",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 17
+       },
+       {
+        "name": "韩玄",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "赵范",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 15
+       },
+       {
+        "name": "丁原",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "朱褒",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "张梁",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 11
+       },
+       {
+        "name": "公孙康",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 11
+       },
+       {
+        "name": "灵帝",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "张卫",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "韩馥",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 9
+       },
+       {
+        "name": "鲍信",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 9
+       },
+       {
+        "name": "金旋",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 9
+       },
+       {
+        "name": "少帝",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "木鹿大王",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "带来洞主",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "王匡",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 7
+       },
+       {
+        "name": "严白虎",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "刘度",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "乔瑁",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "张杨",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "轲比能",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "彻里吉",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "公孙度",
+        "role": "君主",
+        "extra": true,
+        "faction": "群",
+        "mentions": 2
+       }
+      ]
+     },
+     {
+      "name": "文臣",
+      "group": true,
+      "faction": "群",
+      "children": [
+       {
+        "name": "陈宫",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 57
+       },
+       {
+        "name": "董承",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 52
+       },
+       {
+        "name": "审配",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 45
+       },
+       {
+        "name": "王允",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 41
+       },
+       {
+        "name": "何进",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 36
+       },
+       {
+        "name": "李儒",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 35
+       },
+       {
+        "name": "陈登",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 32
+       },
+       {
+        "name": "张松",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 32
+       },
+       {
+        "name": "田丰",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 28
+       },
+       {
+        "name": "郭图",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 28
+       },
+       {
+        "name": "杨松",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 21
+       },
+       {
+        "name": "沮授",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 20
+       },
+       {
+        "name": "逢纪",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 20
+       },
+       {
+        "name": "李肃",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 18
+       },
+       {
+        "name": "陈珪",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "卢植",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "杨彪",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "伏完",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 13
+       },
+       {
+        "name": "王子服",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 12
+       },
+       {
+        "name": "蔡邕",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 11
+       },
+       {
+        "name": "蒯良",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 11
+       },
+       {
+        "name": "辛评",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "阎圃",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 7
+       },
+       {
+        "name": "王累",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 6
+       },
+       {
+        "name": "种辑",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "吴硕",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "黄琬",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "郑泰",
+        "role": "文臣",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "group": true,
+      "faction": "群",
+      "children": [
+       {
+        "name": "吕布",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 375
+       },
+       {
+        "name": "李傕",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 87
+       },
+       {
+        "name": "郭汜",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 65
+       },
+       {
+        "name": "张任",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 63
+       },
+       {
+        "name": "文丑",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 58
+       },
+       {
+        "name": "黄祖",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 56
+       },
+       {
+        "name": "颜良",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 47
+       },
+       {
+        "name": "高顺",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 42
+       },
+       {
+        "name": "冷苞",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 37
+       },
+       {
+        "name": "纪灵",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 36
+       },
+       {
+        "name": "刘璝",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 29
+       },
+       {
+        "name": "华雄",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 27
+       },
+       {
+        "name": "邓贤",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 23
+       },
+       {
+        "name": "侯成",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 22
+       },
+       {
+        "name": "魏续",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 19
+       },
+       {
+        "name": "宋宪",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 18
+       },
+       {
+        "name": "朱儁",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 17
+       },
+       {
+        "name": "吕旷",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 17
+       },
+       {
+        "name": "杨任",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "越吉",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "吕翔",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 15
+       },
+       {
+        "name": "杨怀",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "杨昂",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "曹豹",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "皇甫嵩",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 14
+       },
+       {
+        "name": "杨秋",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 13
+       },
+       {
+        "name": "淳于琼",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 12
+       },
+       {
+        "name": "管亥",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 12
+       },
+       {
+        "name": "高沛",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 12
+       },
+       {
+        "name": "雅丹",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 12
+       },
+       {
+        "name": "杨柏",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "牛辅",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "徐荣",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "张闿",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "蒋奇",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "陈兰",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 7
+       },
+       {
+        "name": "张勋",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 7
+       },
+       {
+        "name": "李堪",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 7
+       },
+       {
+        "name": "雷薄",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 6
+       },
+       {
+        "name": "程远志",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "邢道荣",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "马休",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "成宜",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "胡轸",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "邓茂",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "胡车儿",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "潘凤",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "俞涉",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "马铁",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "梁兴",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "马玩",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "庞羲",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "武安国",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 2
+       },
+       {
+        "name": "程银",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 2
+       },
+       {
+        "name": "张横",
+        "role": "武将",
+        "extra": true,
+        "faction": "群",
+        "mentions": 2
+       }
+      ]
+     },
+     {
+      "name": "其他",
+      "group": true,
+      "faction": "群",
+      "children": [
+       {
+        "name": "貂蝉",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 61
+       },
+       {
+        "name": "于吉",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 29
+       },
+       {
+        "name": "张让",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 20
+       },
+       {
+        "name": "祢衡",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 19
+       },
+       {
+        "name": "吉平",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 19
+       },
+       {
+        "name": "管辂",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 18
+       },
+       {
+        "name": "左慈",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 17
+       },
+       {
+        "name": "华佗",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "普净",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "蔡夫人",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 16
+       },
+       {
+        "name": "何太后",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "董太后",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 10
+       },
+       {
+        "name": "蹇硕",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 9
+       },
+       {
+        "name": "伏皇后",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 9
+       },
+       {
+        "name": "祝融夫人",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 8
+       },
+       {
+        "name": "司马徽",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "赵忠",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "孟节",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 5
+       },
+       {
+        "name": "崔州平",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 4
+       },
+       {
+        "name": "庞德公",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 3
+       },
+       {
+        "name": "段珪",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 2
+       },
+       {
+        "name": "南华老仙",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 1
+       },
+       {
+        "name": "许劭",
+        "role": "其他",
+        "extra": true,
+        "faction": "群",
+        "mentions": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "西晋",
+    "faction": "晋",
+    "children": [
+     {
+      "name": "文臣",
+      "group": true,
+      "faction": "晋",
+      "children": [
+       {
+        "name": "贾充",
+        "role": "文臣",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 32
+       },
+       {
+        "name": "羊祜",
+        "role": "文臣",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 13
+       },
+       {
+        "name": "裴秀",
+        "role": "文臣",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 6
+       },
+       {
+        "name": "张华",
+        "role": "文臣",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 3
+       },
+       {
+        "name": "王浑",
+        "role": "文臣",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 2
+       }
+      ]
+     },
+     {
+      "name": "武将",
+      "group": true,
+      "faction": "晋",
+      "children": [
+       {
+        "name": "杜预",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 17
+       },
+       {
+        "name": "王濬",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 14
+       },
+       {
+        "name": "周旨",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 5
+       },
+       {
+        "name": "胡奋",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 2
+       },
+       {
+        "name": "王戎",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 2
+       },
+       {
+        "name": "唐彬",
+        "role": "武将",
+        "extra": true,
+        "faction": "晋",
+        "mentions": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

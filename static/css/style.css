@@ -1,0 +1,202 @@
+/* 配色：宣纸底 + 墨色文字 + 朱砂点缀；魏蓝 / 蜀绿 / 吴红 / 群雄褐 */
+:root {
+  --paper: #f4efe4;
+  --card: #fbf8f1;
+  --ink: #2b2620;
+  --ink-soft: #6b6157;
+  --line: #d8cfbf;
+  --cinnabar: #a3322a;
+  --serif: "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+  --sans: "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.7;
+}
+
+.hero {
+  padding: 72px 24px 48px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.hero-kicker { margin: 0; color: var(--cinnabar); letter-spacing: .3em; font-size: 13px; }
+.hero h1 { margin: 12px 0 4px; font-family: var(--serif); font-size: 64px; letter-spacing: .25em; font-weight: 900; }
+.hero-sub { margin: 0; font-family: var(--serif); font-size: 20px; color: var(--ink-soft); }
+.hero-meta { margin-top: 20px; font-size: 13px; color: var(--ink-soft); }
+
+main { max-width: 1180px; margin: 0 auto; padding: 32px 24px; }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 32px 36px 24px;
+  margin-bottom: 40px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.03);
+}
+.panel-head { display: flex; gap: 20px; align-items: flex-start; }
+.panel-no {
+  flex: none; width: 52px; height: 52px; line-height: 52px; text-align: center;
+  font-family: var(--serif); font-size: 26px; color: #fff; background: var(--cinnabar); border-radius: 2px;
+}
+.panel h2 { margin: 0; font-family: var(--serif); font-size: 26px; }
+.panel-desc { margin: 6px 0 0; color: var(--ink-soft); font-size: 14px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 4px; }
+.legend-item {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px;
+  border: 1px solid var(--line); border-radius: 14px; background: #fff;
+  font-size: 13px; cursor: pointer; user-select: none; transition: opacity .2s;
+}
+.legend-item .swatch { width: 14px; height: 3px; border-radius: 2px; }
+.legend-item.off { opacity: .35; }
+.legend-reset { border-style: dashed; color: var(--ink-soft); }
+
+.chart { width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.axis text { font-size: 12px; fill: var(--ink-soft); font-family: var(--sans); }
+.axis path, .axis line { stroke: var(--line); }
+.grid line { stroke: var(--line); stroke-dasharray: 2 3; }
+.grid path { display: none; }
+.event-line { stroke: var(--cinnabar); stroke-dasharray: 3 3; opacity: .55; }
+.event-label { font-size: 12px; fill: var(--cinnabar); font-family: var(--serif); }
+.axis-title { font-size: 12px; fill: var(--ink-soft); }
+
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 20px; }
+.finding { border-left: 3px solid var(--cinnabar); background: #fff; padding: 10px 14px; font-size: 14px; }
+.finding b { font-family: var(--serif); }
+
+/* ---- 战役地图 ---- */
+.map-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 20px; margin-top: 20px; }
+.province-label { font-size: 11px; fill: #a99d88; text-anchor: middle; pointer-events: none; }
+.battle { cursor: pointer; transition: opacity .2s; }
+.battle.dim { opacity: .2; }
+.battle-label { font-size: 12px; font-family: var(--serif); fill: var(--ink); paint-order: stroke; stroke: #f7f2e7; stroke-width: 3px; pointer-events: none; }
+.map-legend-title { font-size: 12px; font-weight: bold; fill: var(--ink); }
+.map-legend-text { font-size: 12px; fill: var(--ink-soft); }
+.battle-list { font-size: 13px; }
+.slider-label { display: block; color: var(--ink-soft); }
+.battle-list input[type=range] { width: 100%; accent-color: var(--cinnabar); }
+.play-btn { margin: 6px 0 10px; padding: 4px 12px; border: 1px solid var(--cinnabar); background: #fff; color: var(--cinnabar); border-radius: 3px; cursor: pointer; }
+.battle-items { list-style: none; margin: 0; padding: 0; max-height: 540px; overflow-y: auto; }
+.battle-items li { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 3px; cursor: default; }
+.battle-items li i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.battle-items li small { margin-left: auto; color: var(--ink-soft); }
+.battle-items li.active { background: #efe7d6; }
+.battle-items li.hidden { opacity: .25; }
+
+/* ---- 人物出场热力图 ---- */
+.heatmap-legend { margin-top: 16px; }
+.heatmap-chart { overflow-x: auto; }
+.heatmap-chart svg { display: block; width: 100%; min-width: 900px; }
+.heat-axis { font-size: 11px; fill: var(--ink-soft); }
+.heat-name { font-size: 13px; font-family: var(--serif); fill: var(--ink); }
+.heat-total { font-size: 11px; fill: var(--ink-soft); }
+.heat-span { opacity: .14; }
+.heat-row { transition: opacity .15s; }
+.heat-row.dim { opacity: .3; }
+.heat-row .cell { cursor: crosshair; }
+.heat-col { fill: none; stroke: var(--ink); stroke-width: 1; pointer-events: none; }
+
+/* ---- 州郡势力变化地图 ---- */
+.sub-head { margin: 36px 0 0; padding-top: 24px; border-top: 1px dashed var(--line); font-family: var(--serif); font-size: 20px; }
+.jun { cursor: pointer; }
+.polity { cursor: pointer; }
+.polity:hover { stroke: #2b2620; stroke-width: 1.6; }
+.zhou-border { fill: none; stroke: #2b2620; stroke-width: 0.9; stroke-opacity: .6; stroke-dasharray: 4 2.5; pointer-events: none; }
+.zhou-label { font-size: 11px; font-family: var(--serif); fill: #2b2620; fill-opacity: .7; text-anchor: middle; dominant-baseline: middle;
+  paint-order: stroke; stroke: rgba(251,248,241,.7); stroke-width: 2.5px; pointer-events: none; }
+.polity-label { font-size: 14px; font-family: var(--serif); font-weight: bold; fill: #fff; text-anchor: middle; dominant-baseline: middle;
+  paint-order: stroke; stroke: rgba(43,38,32,.6); stroke-width: 3px; pointer-events: none; }
+.terr-why { margin-top: 4px; }
+.terr-source { font-size: 11.5px; color: var(--ink-soft); line-height: 1.6; margin-top: 12px; }
+.terr-cursor { stroke: var(--ink); stroke-width: 1.5; }
+#territory-strip svg { cursor: pointer; margin-top: 6px; }
+.territory-side { font-size: 13px; }
+.territory-side input[type=range] { width: 100%; accent-color: var(--cinnabar); }
+.terr-title { font-family: var(--serif); font-weight: bold; margin-bottom: 6px; }
+.terr-event { min-height: 64px; padding: 6px 10px; background: #fff; border-left: 3px solid var(--cinnabar); margin-bottom: 10px; }
+.terr-event span { color: var(--cinnabar); margin-right: 6px; }
+.terr-legend { list-style: none; margin: 0; padding: 0; }
+.terr-legend li { display: flex; align-items: center; gap: 8px; padding: 3px 4px; }
+.terr-legend li i { width: 12px; height: 12px; border-radius: 2px; flex: none; }
+.terr-legend li small { margin-left: auto; color: var(--ink-soft); }
+
+/* ---- 旭日图 ---- */
+.sunburst-chart svg { display: block; max-width: 680px; margin: 16px auto 0; }
+.sun-label { font-size: 12px; font-family: var(--serif); }
+.sun-center { font-size: 16px; font-family: var(--serif); fill: var(--ink); }
+.sun-center .sun-hint { font-size: 12px; fill: var(--ink-soft); }
+.sunburst-roster { margin-top: 18px; max-height: 420px; overflow-y: auto; border-top: 1px solid #e4dccb; padding-top: 10px; }
+.roster-title { font-family: var(--serif); font-size: 14px; color: var(--ink-soft); margin-bottom: 8px; }
+.roster-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px 18px; }
+.roster-head { font-family: var(--serif); font-size: 14px; margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+.roster-head i { width: 10px; height: 10px; display: inline-block; }
+.roster-head span { color: var(--ink-soft); font-size: 12px; }
+.roster-names { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.roster-name { font-size: 13px; padding: 1px 6px; background: #fff; border: 1px solid #e4dccb; border-radius: 2px; cursor: default; white-space: nowrap; }
+.roster-name small { margin-left: 3px; color: var(--ink-soft); font-size: 11px; }
+.roster-name:hover { border-color: var(--cinnabar); }
+/* 可折叠区块（人物名录） */
+.fold { margin-top: 18px; border-top: 1px solid #e4dccb; padding-top: 10px; }
+.fold > summary { cursor: pointer; font-family: var(--serif); font-size: 14px; color: var(--ink-soft); user-select: none; }
+.fold > summary:hover { color: var(--cinnabar); }
+.fold .sunburst-roster { margin-top: 8px; border-top: none; }
+/* 折线图：其余人物 */
+#line-others .roster-groups { max-height: 360px; overflow-y: auto; margin-top: 8px; }
+#line-others .roster-name { cursor: pointer; }
+#line-others .roster-name.picked { background: var(--cinnabar); border-color: var(--cinnabar); color: #fff; }
+#line-others .roster-name.picked small { color: #fbe9e2; }
+.others-tools { display: flex; align-items: center; gap: 12px; margin-top: 8px; font-size: 12px; color: var(--ink-soft); }
+.others path { pointer-events: none; }
+
+/* ---- 径向层次树 ---- */
+.tree-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 13px; color: var(--ink-soft); }
+.tree-legend .rel { display: inline-flex; align-items: center; gap: 6px; }
+.lineage-chart svg { display: block; max-width: 1000px; margin: 0 auto; cursor: grab; }
+.lineage-chart svg.full { max-width: 1200px; }
+.tree-group { font-size: 11px; font-family: var(--serif); fill: var(--ink-soft); font-weight: bold; paint-order: stroke; stroke: var(--card); stroke-width: 3px; }
+.lineage-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 4px; font-size: 13px; }
+.lineage-tools button { border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); padding: 4px 12px; border-radius: 14px; cursor: pointer; font: inherit; }
+.lineage-tools button.on { background: var(--ink); color: var(--card); border-color: var(--ink); }
+.lineage-tools .hint { color: var(--ink-soft); margin-left: 6px; }
+.tree-label { font-size: 12px; font-family: var(--serif); fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 3px; }
+.tree-faction { font-size: 15px; font-weight: bold; font-family: var(--serif); fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 4px; }
+.tree-node { transition: opacity .2s; }
+.tree-node.dim, .lineage-chart path.dim { opacity: .12; }
+.lineage-chart path { transition: opacity .2s; }
+
+/* ---- 词云 ---- */
+.cloud-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 20px; margin-top: 16px; align-items: start; }
+.wordcloud-chart svg { display: block; width: 100%; }
+.cloud-word { cursor: pointer; transition: opacity .2s; }
+.cloud-word:hover { opacity: .75; }
+.cloud-word.dim { opacity: .15; }
+.cloud-titles { max-height: 520px; overflow-y: auto; font-size: 13px; color: var(--ink); font-family: var(--serif); }
+.cloud-head { color: var(--ink-soft); margin-bottom: 8px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.cloud-head button { border: 1px solid #c9bea9; background: transparent; padding: 2px 8px; cursor: pointer; font-size: 12px; color: var(--ink-soft); }
+.cloud-titles ol { list-style: none; padding: 0; margin: 0; }
+.cloud-titles li { padding: 5px 0; border-bottom: 1px dashed #e3dccd; line-height: 1.5; }
+.cloud-no { color: var(--ink-soft); margin-right: 8px; font-size: 12px; }
+.cloud-titles mark { background: none; color: var(--cinnabar); font-weight: bold; }
+@media (max-width: 860px) { .cloud-wrap { grid-template-columns: 1fr; } }
+
+.source { margin: 20px 0 0; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 12px; color: var(--ink-soft); }
+
+.tooltip {
+  position: fixed; pointer-events: none; opacity: 0; transition: opacity .15s;
+  background: rgba(43,38,32,.94); color: #fff; padding: 10px 14px; border-radius: 4px;
+  font-size: 13px; line-height: 1.6; min-width: 150px; z-index: 10;
+}
+.tooltip .tt-title { font-family: var(--serif); font-size: 14px; margin-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,.2); }
+.tooltip .tt-row { display: flex; justify-content: space-between; gap: 16px; }
+.tooltip .tt-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+
+.footer { text-align: center; padding: 32px 24px 48px; color: var(--ink-soft); font-size: 13px; border-top: 1px solid var(--line); }
+.footer p { margin: 4px 0; }
